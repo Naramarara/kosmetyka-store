@@ -1,24 +1,24 @@
-# Тестовий магазин
+# Test Storefront
 
-## Запуск на ПК
+## Run on a PC
 
-Потрібен Node.js 24 або новіший. У папці проєкту виконайте `node server.mjs` і відкрийте [магазин](http://127.0.0.1:4173/). Встановлювати залежності не потрібно.
+Use Node.js 24 or later. From the project directory, run `node server.mjs` and open the [storefront](http://127.0.0.1:4173/). No dependency installation is required.
 
-На першому запуску сервер створює локальну базу SQLite і файл `data/owner-access.txt` з логіном та паролем власника. У нижній частині сайту відкрийте «Розділ власника» і увійдіть з цими даними. База зберігає товари, акаунти, замовлення та бонуси між запусками.
+On first launch, the server creates a local SQLite database and writes the owner account credentials to `data/owner-access.txt`. Open the owner dashboard from the footer and sign in with those credentials. Products, accounts, orders, and rewards are saved between restarts.
 
-У магазині є демонстраційні товари та відділення доставки. Код підтвердження реєстрації в тестовому режимі видно на екрані. На екрані тестової оплати можна підтвердити або скасувати платіж.
+The store includes demo products and delivery branches. In test mode, the registration verification code appears on screen. On the test payment screen, you can confirm or cancel the payment without moving real money.
 
-## Перевірка на телефоні
+## Test on a Phone
 
-Для перевірки в одній локальній мережі з ПК зупиніть попередній запуск і запустіть тестовий сервер у PowerShell.
+Connect your phone and PC to the same local network. Stop the running server, then restart it in PowerShell.
 
 ```powershell
 $env:STORE_HOST = '0.0.0.0'
 node server.mjs
 ```
 
-Відкрийте на телефоні `http://IP-АДРЕСА-ПК:4173/`, підставивши локальну IPv4-адресу ПК. Режим призначений для тестування в довіреній локальній мережі. За замовчуванням сервер доступний лише на ПК.
+On your phone, open `http://PC-IP-ADDRESS:4173/` and replace `PC-IP-ADDRESS` with the PC’s local IPv4 address. Use this mode on a trusted local network. By default, the server is accessible only from the PC.
 
-## Автоматична перевірка
+## Run the Automated Test
 
-Виконайте `node --test`. Перевірка використовує окрему тимчасову базу й охоплює реєстрацію, роботу з товарами, резерв, тестову оплату, бонуси, повернення та безкоштовну доставку з третього замовлення.
+Run `node --test`. The test uses a separate temporary database and covers registration, product management, stock reservations, test payments, rewards, refunds, and free Kyiv courier delivery starting with the third order.
