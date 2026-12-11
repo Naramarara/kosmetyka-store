@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fcf8f5">
+  <meta name="description" content="Догляд за обличчям і волоссям, декоративна косметика та дієтичні добавки." data-i18n-attr="content">
+  <title data-i18n>Назва магазину — косметика та догляд</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <div class="shipping-strip" data-i18n>Безкоштовна доставка Новою поштою та Укрпоштою</div>
+  <header class="header">
+    <div class="wrap header-inner">
+      <a class="wordmark" href="/" aria-label="Назва магазину — головна" data-i18n-attr="aria-label"><span aria-hidden="true" class="brand-mark">✳</span><span data-i18n>Назва магазину</span></a>
+      <nav aria-label="Основна навігація" data-i18n-attr="aria-label">
+        <a href="#catalog" data-i18n>Каталог</a>
+        <button class="nav-link" type="button" data-action="shipping" data-i18n>Доставка</button>
+        <a href="#contacts" data-i18n>Контакти</a>
+      </nav>
+      <div class="header-actions">
+        <div class="language-choice">
+          <span id="language-code" class="language-code" aria-hidden="true">UA</span>
+          <select id="language" class="language-select" aria-label="Мова" data-i18n-attr="aria-label">
+            <option value="uk" lang="uk">Українська</option>
+            <option value="ru" lang="ru">Русский</option>
+            <option value="en" lang="en">English</option>
+          </select>
+        </div>
+        <button id="account-link" class="icon-link" type="button" data-action="account" aria-label="Особистий кабінет" data-i18n-attr="aria-label"></button>
+        <button id="cart-link" class="icon-link" type="button" data-action="cart" aria-label="Кошик" data-i18n-attr="aria-label"></button>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section class="hero wrap" aria-labelledby="hero-heading">
+      <div class="hero-content">
+        <h1 id="hero-heading"><span data-i18n>Догляд, який</span><br><em data-i18n>вам пасує.</em></h1>
+        <p data-i18n>Косметика для обличчя й волосся, макіяж і дієтичні добавки в одному місці.</p>
+        <a class="button primary" href="#catalog" data-i18n>До каталогу</a>
+      </div>
+      <div class="hero-art" role="img" aria-label="Засоби для догляду на рожевому тлі" data-i18n-attr="aria-label"></div>
+    </section>
+    <section class="catalog wrap" id="catalog" aria-labelledby="catalog-heading">
+      <div class="catalog-heading">
+        <div>
+          <h2 id="catalog-heading" data-i18n>Каталог</h2>
+          <p id="product-count" class="muted" aria-live="polite">Завантажуємо товари…</p>
+        </div>
+        <div class="filter-anchor">
+          <button class="button outline filter-button" type="button" data-action="filters" aria-expanded="false" aria-controls="filters" id="filter-button"></button>
+          <div class="filter-panel" id="filters" hidden></div>
+        </div>
+      </div>
+      <div id="filter-summary" class="filter-summary" hidden></div>
+      <div id="products" class="products"></div>
+    </section>
+  </main>
+  <footer id="contacts">
+    <div class="wrap footer-inner">
+      <div><a class="wordmark" href="/"><span class="brand-mark" aria-hidden="true">✳</span><span data-i18n>Назва магазину</span></a><p class="muted" data-i18n>Косметика та догляд</p></div>
+      <div class="footer-links"><button class="nav-link" type="button" data-action="shipping" data-i18n>Оплата та доставка</button><button class="nav-link" type="button" data-action="owner" data-i18n>Розділ власника</button></div>
+      <div><strong data-i18n>Контакти</strong><p class="muted" data-i18n>Telegram · контакт буде додано</p></div>
+    </div>
+  </footer>
+  <dialog id="dialog" aria-labelledby="dialog-title">
+    <div class="dialog-frame" id="dialog-content"></div>
+  </dialog>
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+</body>
+</html>
